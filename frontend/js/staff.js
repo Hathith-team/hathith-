@@ -244,3 +244,4 @@ function updateTimers() {
         element.textContent = countdownText(seconds);
     });
 }
+window.lastOrders = orders;
