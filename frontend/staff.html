@@ -1,1 +1,52 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>الكاشير | حثيث</title><link rel="stylesheet" href="/static/css/style.css"></head><body><header class="top"><a class="brand" href="/">حَثيث <small>STAFF</small></a><a href="/manager">لوحة المدير</a></header><main class="dashboard"><section id="loginPanel" class="panel"><h1>دخول الموظفين</h1><input id="username" placeholder="اسم المستخدم"><input id="password" type="password" placeholder="كلمة المرور"><button class="btn" id="login">دخول</button><p id="loginMsg"></p></section><section id="ordersPanel" class="hidden"><div class="section-head"><h1>طلبات الكاشير</h1><button class="btn ghost" id="logout">تسجيل الخروج</button></div><div id="orders" class="orders"></div></section></main><script src="/static/js/staff.js"></script></body></html>
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>الكاشير | حثيث</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header class="top">
+    <a class="brand" href="/">حَثيث <small>STAFF</small></a>
+    <a href="/manager">لوحة المدير</a>
+</header>
+
+<main class="dashboard">
+
+    <section id="loginPanel" class="panel">
+        <h1>دخول الموظفين</h1>
+        <input id="username" placeholder="اسم المستخدم">
+        <input id="password" type="password" placeholder="كلمة المرور">
+        <button class="btn" id="login">دخول</button>
+        <p id="loginMsg"></p>
+    </section>
+
+    <section id="ordersPanel" class="hidden">
+
+        <div class="section-head">
+            <h1>طلبات الكاشير</h1>
+            <button class="btn ghost" id="logout">تسجيل الخروج</button>
+        </div>
+
+        <section class="panel">
+            <h2>الطلبات النشطة</h2>
+            <p class="hint">تظهر هنا الطلبات حتى اكتمالها.</p>
+            <div id="orders" class="orders"></div>
+        </section>
+
+        <section class="panel" style="margin-top:25px">
+            <h2>الطلبات المكتملة</h2>
+            <p class="hint">الطلبات التي انتهت مدة تقديمها.</p>
+            <div id="completedOrders" class="orders"></div>
+        </section>
+
+    </section>
+
+</main>
+
+<script src="/static/js/staff.js"></script>
+</body>
+</html>
